@@ -1,0 +1,40 @@
+name: share_drive
+description: Hybrid Smart Mobility Platform – MVP
+publish_to: "none"
+version: 2.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ── State Management ──────────────────────────────────
+  flutter_riverpod: ^2.4.9
+
+  # ── Navigation ────────────────────────────────────────
+  go_router: ^13.0.0
+
+  # ── Local Storage ─────────────────────────────────────
+  shared_preferences: ^2.2.2
+
+  # ── Maps (placeholder — enable when adding real maps) ─
+  # google_maps_flutter: ^2.5.0
+
+  # ── UI ───────────────────────────────────────────────
+  cupertino_icons: ^1.0.2
+
+  # ── Utils ────────────────────────────────────────────
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

@@ -1,0 +1,77 @@
+{
+  "@@locale": "en",
+  "appName": "Share Drive",
+  "@appName": { "description": "App name" },
+
+  "welcome": "Welcome back",
+  "signIn": "Sign In",
+  "signUp": "Create Account",
+  "email": "Email",
+  "password": "Password",
+  "fullName": "Full Name",
+  "phoneNumber": "Phone Number",
+  "confirmPassword": "Confirm Password",
+  "forgotPassword": "Forgot Password?",
+  "alreadyHaveAccount": "Already have an account?",
+  "dontHaveAccount": "Don't have an account?",
+
+  "roleSelection": "How will you use Share Drive?",
+  "passenger": "Passenger",
+  "driver": "Driver",
+  "passengerDesc": "Book rides instantly and travel with ease",
+  "driverDesc": "Accept ride requests and earn money on your own schedule",
+
+  "whereToGo": "Where would you like to go?",
+  "requestRide": "Request a Ride",
+  "confirmRide": "Confirm Ride",
+  "pickupLocation": "Pickup Location",
+  "destination": "Destination",
+  "estimatedFare": "Estimated Fare",
+  "lookingForDriver": "Finding your driver",
+  "cancelRide": "Cancel Ride",
+
+  "driverOnWay": "Driver is on the way",
+  "driverArrived": "Driver has arrived",
+  "tripInProgress": "Trip in progress",
+  "tripCompleted": "Trip Completed!",
+
+  "rateYourDriver": "Rate Your Driver",
+  "submitRating": "Submit Rating",
+  "skip": "Skip",
+
+  "wallet": "Wallet",
+  "availableBalance": "Available Balance",
+  "topUp": "Top Up",
+  "history": "History",
+  "recentTransactions": "Recent Transactions",
+
+  "notifications": "Notifications",
+  "markAllRead": "Mark all read",
+
+  "profile": "Profile",
+  "signOut": "Sign Out",
+  "settings": "Settings",
+
+  "transport": "Transport",
+  "carRide": "Car Ride",
+  "bus": "Bus",
+  "scooter": "Scooter",
+  "carpool": "Carpool",
+
+  "online": "Online",
+  "offline": "Offline",
+  "viewRideRequests": "View Ride Requests",
+  "acceptRide": "Accept",
+  "declineRide": "Decline",
+  "startTrip": "Start Trip",
+  "completeTrip": "Complete Trip",
+  "arrivedAtPickup": "I've Arrived at Pickup",
+
+  "egp": "EGP",
+  "km": "km",
+  "min": "min",
+  "seatsAvailable": "{count} seats left",
+  "@seatsAvailable": {
+    "placeholders": { "count": { "type": "int" } }
+  }
+}

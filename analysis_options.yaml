@@ -1,0 +1,23 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_single_quotes: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_fields: true
+    unnecessary_this: true
+    use_key_in_widget_constructors: true
+    sort_child_properties_last: true
+    sized_box_for_whitespace: true
+
+analyzer:
+  errors:
+    missing_required_param: error
+    missing_return: error
+    dead_code: warning
+  exclude:
+    - lib/l10n/**
+    - '**/*.g.dart'
+    - '**/*.freezed.dart'

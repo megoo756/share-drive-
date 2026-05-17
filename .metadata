@@ -1,0 +1,20 @@
+version:
+  revision: "02085feb3f"
+  channel: "stable"
+
+project_type: app
+
+migration:
+  platforms:
+    - platform: root
+      create_revision: 02085feb3f
+      base_revision: 02085feb3f
+    - platform: android
+      create_revision: 02085feb3f
+      base_revision: 02085feb3f
+    - platform: ios
+      create_revision: 02085feb3f
+      base_revision: 02085feb3f
+    - platform: windows
+      create_revision: 02085feb3f
+      base_revision: 02085feb3f

@@ -1,0 +1,76 @@
+{
+  "@@locale": "ar",
+  "appName": "شير درايف",
+
+  "welcome": "مرحباً بعودتك",
+  "signIn": "تسجيل الدخول",
+  "signUp": "إنشاء حساب",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "fullName": "الاسم الكامل",
+  "phoneNumber": "رقم الهاتف",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "alreadyHaveAccount": "لديك حساب بالفعل؟",
+  "dontHaveAccount": "ليس لديك حساب؟",
+
+  "roleSelection": "كيف ستستخدم شير درايف؟",
+  "passenger": "راكب",
+  "driver": "سائق",
+  "passengerDesc": "احجز رحلتك فوراً وسافر بسهولة",
+  "driverDesc": "اقبل طلبات الرحلات واكسب المال وفق جدولك",
+
+  "whereToGo": "إلى أين تريد الذهاب؟",
+  "requestRide": "طلب رحلة",
+  "confirmRide": "تأكيد الرحلة",
+  "pickupLocation": "نقطة الانطلاق",
+  "destination": "الوجهة",
+  "estimatedFare": "الأجرة المتوقعة",
+  "lookingForDriver": "جاري البحث عن سائق",
+  "cancelRide": "إلغاء الرحلة",
+
+  "driverOnWay": "السائق في الطريق إليك",
+  "driverArrived": "وصل السائق",
+  "tripInProgress": "الرحلة جارية",
+  "tripCompleted": "اكتملت الرحلة!",
+
+  "rateYourDriver": "قيّم سائقك",
+  "submitRating": "إرسال التقييم",
+  "skip": "تخطي",
+
+  "wallet": "المحفظة",
+  "availableBalance": "الرصيد المتاح",
+  "topUp": "شحن",
+  "history": "السجل",
+  "recentTransactions": "آخر المعاملات",
+
+  "notifications": "الإشعارات",
+  "markAllRead": "تحديد الكل كمقروء",
+
+  "profile": "الملف الشخصي",
+  "signOut": "تسجيل الخروج",
+  "settings": "الإعدادات",
+
+  "transport": "المواصلات",
+  "carRide": "سيارة أجرة",
+  "bus": "أتوبيس",
+  "scooter": "سكوتر",
+  "carpool": "مشاركة رحلة",
+
+  "online": "متصل",
+  "offline": "غير متصل",
+  "viewRideRequests": "عرض طلبات الرحلات",
+  "acceptRide": "قبول",
+  "declineRide": "رفض",
+  "startTrip": "بدء الرحلة",
+  "completeTrip": "إنهاء الرحلة",
+  "arrivedAtPickup": "وصلت لنقطة الانطلاق",
+
+  "egp": "جنيه",
+  "km": "كم",
+  "min": "دقيقة",
+  "seatsAvailable": "{count} مقعد متاح",
+  "@seatsAvailable": {
+    "placeholders": { "count": { "type": "int" } }
+  }
+}
